@@ -1,0 +1,6 @@
+# Rapports bruts des essais, publiés seulement après relecture
+/rapports/
+# Environnements et secrets locaux : jamais dans le dépôt
+.env
+*.pem
+*.key
